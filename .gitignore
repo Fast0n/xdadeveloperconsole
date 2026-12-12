@@ -4,4 +4,12 @@ API/PyQL/__pycache__
 API/constants/__pycache__
 API/.DS_Store
 img/.DS_Store
+.DS_Store.idea/
+*.iml
+.gradle/
+build/
+local.properties
 .DS_Store
+captures/
+.externalNativeBuild/
+.cxx/
